@@ -1,0 +1,37 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: meeting-doc-generator
+  version: 1.0.0
+  display_name: Beratungs-Dokumentenpaket
+  description: Meeting- und Dokumentenpaket-Generator fuer Finanzberatung. Erstellt Beratungsvorbereitung, Protokoll, Massnahmenplan,
+    To-do-Liste und Fragenkatalog fuer Gespraeche mit Bank, Versicherer, Steuerberater oder Treuhaender.
+  repository: https://github.com/philippfrenzel/meeting-doc-generator
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - meeting
+  - documentation
+  - financial-advice
+  - protocol
+  - action-plan
+spec:
+  skills:
+  - name: meeting-doc-generator
+    display_name: Beratungs-Dokumentenpaket
+    description: Meeting- und Dokumentenpaket-Generator fuer Finanzberatung. Erstellt Beratungsvorbereitung, Protokoll, Massnahmenplan,
+      To-do-Liste und Fragenkatalog fuer Gespraeche mit Bank, Versicherer, Steuerberater oder Treuhaender.
+    path: ./skills/SKILL.md
+    tags:
+    - dokumentation
+    - beratung
+    - protokoll
+  instructions:
+  - name: meeting-templates-reference
+    display_name: Meeting Templates Reference
+    description: Referenzdaten fuer Beratungs-Dokumentenpaket.
+    path: ./references/meeting-templates-reference.md
+    tags:
+    - dokumentation
+    - beratung
